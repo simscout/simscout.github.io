@@ -58,18 +58,23 @@
     snow: '<path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/>',
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
     temple: '<path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3zM4 11h16"/>',
+    coins: '<circle cx="9" cy="9" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18M7 6h1v4M16.71 13.88l.7.71-2.82 2.82"/>',
+    taxi: '<path d="M10 3h4l1 3M3 13l2-5.6A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.4L21 13v4a1 1 0 0 1-1 1h-1M3 13v4a1 1 0 0 0 1 1h1M3 13h18M9 18h6"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+    lang: '<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>',
+    ext: '<path d="M7 17 17 7M7 7h10v10"/>',
+    edit: '<path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/>',
     pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>'
   };
   // emoji -> icon; "f" = filled shape, "a" = accent colour
   var M = {
     '🌍': 'globe', '🌎': 'globe', '🌏': 'globe', '🌐': 'globe', '📶': 'signal', '🛜': 'wifi', '📞': 'phone', '🔔': 'bell',
-    '📱': 'mobile', '📵': 'nomobile', '⚠': 'alert', '🚨': 'alertc', '💬': 'chat', '🗣': 'chat', '✈': 'plane', '💱': 'swap',
+    '📱': 'mobile', '📵': 'nomobile', '⚠': 'alert', '🚨': 'alertc', '💬': 'chat', '🗣': 'lang', '✈': 'plane', '💱': 'swap',
     '📊': 'chart', '⚡': 'zap', '♡': 'heart', '♥': 'heart f a', '💜': 'heart f a', '💙': 'heart f a', '🏠': 'home', '📉': 'down',
     '👥': 'users', '🤝': 'users', '👋': 'smile', '🔍': 'search', '✅': 'okc a', '⚙': 'tool', '🛠': 'tool', '🎨': 'palette',
     '🧮': 'calc', '⭐': 'star f g', '⚖': 'scale', '✉': 'mail', '📩': 'mail', '🔒': 'lock', '📄': 'doc', '📋': 'doc', '🧭': 'compass',
-    '💡': 'bulb', '🎯': 'target', '⏳': 'wait', '🔊': 'sound', '🔌': 'plug', '💁': 'info', '🚗': 'car', '🚕': 'car', '🕒': 'clock',
+    '💡': 'bulb', '🎯': 'target', '⏳': 'wait', '🔊': 'sound', '🔌': 'plug', '💁': 'info', '🚗': 'car', '🚕': 'taxi', '🕒': 'clock',
     '🎉': 'party', '💧': 'drop', '🌤': 'weather', '🗺': 'map', '💳': 'card', '🛂': 'id', '🧳': 'bag', '🛡': 'shield', '🪖': 'shield',
-    '👀': 'eye', '🛒': 'cart', '📅': 'cal', '🏔': 'peak', '⛰': 'peak', '🏜': 'sun', '❄': 'snow', '🌴': 'sun', '🏯': 'temple', '🦘': 'globe', '📍': 'pin'
+    '👀': 'eye', '🛒': 'cart', '📅': 'cal', '🏔': 'peak', '⛰': 'peak', '🏜': 'sun', '❄': 'snow', '🌴': 'sun', '🏯': 'temple', '🦘': 'globe', '📍': 'pin', '💵': 'coins', '↗': 'ext', '✎': 'edit'
   };
   var keys = Object.keys(M).sort(function (a, b) { return b.length - a.length; });
   var RE = new RegExp('(' + keys.map(function (k) { return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')️?', 'g');
