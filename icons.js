@@ -65,6 +65,8 @@
     edit: '<path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/>',
     type: '<path d="M4 7V4h16v3M9 20h6M12 4v16"/>',
     share: '<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M16 6l-4-4-4 4M12 2v13"/>',
+    buoy: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24M14.83 14.83l4.24 4.24M14.83 9.17l4.24-4.24M4.93 19.07l4.24-4.24"/>',
+    xc: '<circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/>',
     pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>'
   };
   // emoji -> icon; "f" = filled shape, "a" = accent colour
@@ -76,7 +78,7 @@
     '🧮': 'calc', '⭐': 'star f g', '⚖': 'scale', '✉': 'mail', '📩': 'mail', '🔒': 'lock', '📄': 'doc', '📋': 'doc', '🧭': 'compass',
     '💡': 'bulb', '🎯': 'target', '⏳': 'wait', '🔊': 'sound', '🔌': 'plug', '💁': 'info', '🚗': 'car', '🚕': 'taxi', '🕒': 'clock',
     '🎉': 'party', '💧': 'drop', '🌤': 'weather', '🗺': 'map', '💳': 'card', '🛂': 'id', '🧳': 'bag', '🛡': 'shield', '🪖': 'shield',
-    '👀': 'eye', '🛒': 'cart', '📅': 'cal', '🏔': 'peak', '⛰': 'peak', '🏜': 'sun', '❄': 'snow', '🌴': 'sun', '🏯': 'temple', '🦘': 'globe', '📍': 'pin', '💵': 'coins', '↗': 'ext', '✎': 'edit', '🔠': 'type', '📤': 'share'
+    '👀': 'eye', '🛒': 'cart', '📅': 'cal', '🏔': 'peak', '⛰': 'peak', '🏜': 'sun', '❄': 'snow', '🌴': 'sun', '🏯': 'temple', '🦘': 'globe', '📍': 'pin', '💵': 'coins', '↗': 'ext', '✎': 'edit', '🔠': 'type', '📤': 'share', '🛟': 'buoy', '❌': 'xc'
   };
   var keys = Object.keys(M).sort(function (a, b) { return b.length - a.length; });
   var RE = new RegExp('(' + keys.map(function (k) { return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')️?', 'g');
