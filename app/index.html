@@ -2301,7 +2301,7 @@ $('plan').addEventListener('click', e => { if (e.target === $('plan')) $('plan')
 $('rank').addEventListener('click', e => { if (e.target === $('rank')) $('rank').close(); });
 
 /* ---- support SimScout: share, rate, and a one-time thank-you card after a few provider visits ---- */
-const PLAY_LIVE = false; /* switch on once the app is on Google Play */
+const PLAY_LIVE = true; /* on Google Play since 2026-12-29 */
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.simscout';
 const SITE_URL = 'https://simscout.github.io/';
 const lsJ = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
@@ -2325,7 +2325,9 @@ $('rateStars').onclick = e => { const b = e.target.closest('[data-r]'); if (!b) 
     ? (PLAY_LIVE ? '<p>' + T('Thank you! A rating on Google Play helps other travellers find us.') + '</p><a class="btn primary wide" href="' + PLAY_URL + '" target="_blank" rel="noopener">' + T('Rate on Google Play') + '</a>'
                  : '<p>' + T('Thank you! The best way to support us is to share SimScout with a friend who’s travelling.') + '</p>')
       + '<button class="btn wide" type="button" id="rateShare">' + T('Share SimScout with a friend') + '</button>'
-    : '<p>' + T('Sorry it’s not great yet. What should we improve? We read every message.') + '</p><a class="btn primary wide" href="mailto:esimscout@gmail.com?subject=' + encodeURIComponent('SimScout feedback (' + r + '/5)') + '">' + T('Send feedback') + '</a>';
+    : '<p>' + T('Sorry it’s not great yet. What should we improve? We read every message.') + '</p><a class="btn primary wide" href="mailto:esimscout@gmail.com?subject=' + encodeURIComponent('SimScout feedback (' + r + '/5)') + '">' + T('Send feedback') + '</a>'
+      /* the Google Play link is offered whatever the rating: never steer only happy people to the store */
+      + (PLAY_LIVE ? '<a class="btn wide" href="' + PLAY_URL + '" target="_blank" rel="noopener">' + T('Rate on Google Play') + '</a>' : '');
   if ($('rateShare')) $('rateShare').onclick = () => shareApp('rate'); };
 $('rateClose').onclick = () => $('rate').close();
 $('rate').addEventListener('click', e => { if (e.target === $('rate')) $('rate').close(); });
