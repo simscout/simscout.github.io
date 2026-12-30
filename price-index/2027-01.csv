@@ -1,0 +1,101 @@
+destination,country_code,basket,lowest_usd,typical_usd,providers,edition
+Australia,AU,"5 GB, 7 days",2.53,6.02,74,2027-01
+Austria,AT,"5 GB, 7 days",1.58,5.5,74,2027-01
+Belgium,BE,"5 GB, 7 days",1.58,5.5,74,2027-01
+Brazil,BR,"5 GB, 7 days",4.07,11.74,74,2027-01
+Canada,CA,"5 GB, 7 days",5.39,11.49,75,2027-01
+China,CN,"5 GB, 7 days",2.4,6.9,73,2027-01
+Costa Rica,CR,"5 GB, 7 days",6.21,15.23,74,2027-01
+Croatia,HR,"5 GB, 7 days",1.58,5.5,74,2027-01
+Cyprus,CY,"5 GB, 7 days",1.44,5.5,74,2027-01
+Czechia,CZ,"5 GB, 7 days",1.58,5.54,74,2027-01
+Denmark,DK,"5 GB, 7 days",1.58,5.5,74,2027-01
+Egypt,EG,"5 GB, 7 days",3.67,10.45,73,2027-01
+France,FR,"5 GB, 7 days",1.5,5.89,74,2027-01
+Georgia,GE,"5 GB, 7 days",2.87,8.4,73,2027-01
+Germany,DE,"5 GB, 7 days",1.58,5.47,74,2027-01
+Greece,GR,"5 GB, 7 days",1.58,5.45,74,2027-01
+Hong Kong,HK,"5 GB, 7 days",1.57,6.14,70,2027-01
+Hungary,HU,"5 GB, 7 days",1.58,5.45,74,2027-01
+Iceland,IS,"5 GB, 7 days",1.58,5.95,74,2027-01
+India,IN,"5 GB, 7 days",3.48,9.69,73,2027-01
+Indonesia,ID,"5 GB, 7 days",2.48,5.94,73,2027-01
+Ireland,IE,"5 GB, 7 days",1.58,5.5,74,2027-01
+Italy,IT,"5 GB, 7 days",1.44,5.5,74,2027-01
+Japan,JP,"5 GB, 7 days",2.4,5.96,76,2027-01
+Kenya,KE,"5 GB, 7 days",8.07,17.49,71,2027-01
+Malaysia,MY,"5 GB, 7 days",1.88,5.29,74,2027-01
+Mexico,MX,"5 GB, 7 days",4.94,12.63,74,2027-01
+Morocco,MA,"5 GB, 7 days",4.62,10.19,73,2027-01
+Netherlands,NL,"5 GB, 7 days",1.58,5.5,74,2027-01
+New Zealand,NZ,"5 GB, 7 days",3.34,7.89,73,2027-01
+Norway,NO,"5 GB, 7 days",1.58,5.5,74,2027-01
+Philippines,PH,"5 GB, 7 days",2.84,7.42,74,2027-01
+Poland,PL,"5 GB, 7 days",1.58,5.54,74,2027-01
+Portugal,PT,"5 GB, 7 days",1.58,5.5,74,2027-01
+Saudi Arabia,SA,"5 GB, 7 days",6.03,11.94,72,2027-01
+Singapore,SG,"5 GB, 7 days",1.72,5.63,74,2027-01
+South Africa,ZA,"5 GB, 7 days",4.91,11.49,73,2027-01
+South Korea,KR,"5 GB, 7 days",2.44,5.99,74,2027-01
+Spain,ES,"5 GB, 7 days",1.46,5.5,74,2027-01
+Sri Lanka,LK,"5 GB, 7 days",3.48,8.5,72,2027-01
+Sweden,SE,"5 GB, 7 days",1.58,5.5,74,2027-01
+Switzerland,CH,"5 GB, 7 days",1.58,5.82,74,2027-01
+Taiwan,TW,"5 GB, 7 days",2.51,8.49,68,2027-01
+Tanzania,TZ,"5 GB, 7 days",8.16,19.19,71,2027-01
+Thailand,TH,"5 GB, 7 days",2.38,5.99,74,2027-01
+Türkiye,TR,"5 GB, 7 days",1.02,4.5,74,2027-01
+United Arab Emirates,AE,"5 GB, 7 days",4.92,12.5,71,2027-01
+United Kingdom,GB,"5 GB, 7 days",1.44,5.5,74,2027-01
+United States,US,"5 GB, 7 days",2.4,6.57,75,2027-01
+Vietnam,VN,"5 GB, 7 days",2.06,6.24,74,2027-01
+Australia,AU,"10 GB, 14 days",4.69,10.1,74,2027-01
+Austria,AT,"10 GB, 14 days",3.42,8.8,74,2027-01
+Belgium,BE,"10 GB, 14 days",3.57,8.95,74,2027-01
+Brazil,BR,"10 GB, 14 days",10.08,18.57,74,2027-01
+Canada,CA,"10 GB, 14 days",8.99,19.9,75,2027-01
+China,CN,"10 GB, 14 days",4.24,11.89,73,2027-01
+Costa Rica,CR,"10 GB, 14 days",9.91,24.08,73,2027-01
+Croatia,HR,"10 GB, 14 days",3.41,9.21,74,2027-01
+Cyprus,CY,"10 GB, 14 days",3.65,8.95,74,2027-01
+Czechia,CZ,"10 GB, 14 days",3.42,8.95,74,2027-01
+Denmark,DK,"10 GB, 14 days",3.42,9.38,74,2027-01
+Egypt,EG,"10 GB, 14 days",6.9,16.99,73,2027-01
+France,FR,"10 GB, 14 days",3.81,9.55,74,2027-01
+Georgia,GE,"10 GB, 14 days",5.21,14.8,73,2027-01
+Germany,DE,"10 GB, 14 days",3.41,9.25,74,2027-01
+Greece,GR,"10 GB, 14 days",3.42,9.26,74,2027-01
+Hong Kong,HK,"10 GB, 14 days",2.85,10.25,70,2027-01
+Hungary,HU,"10 GB, 14 days",3.65,9.23,74,2027-01
+Iceland,IS,"10 GB, 14 days",3.65,9.46,74,2027-01
+India,IN,"10 GB, 14 days",6.26,16.91,73,2027-01
+Indonesia,ID,"10 GB, 14 days",4.34,9.9,73,2027-01
+Ireland,IE,"10 GB, 14 days",3.65,9.06,74,2027-01
+Italy,IT,"10 GB, 14 days",3.65,9.29,74,2027-01
+Japan,JP,"10 GB, 14 days",4.4,9.95,76,2027-01
+Kenya,KE,"10 GB, 14 days",15.69,28.68,69,2027-01
+Malaysia,MY,"10 GB, 14 days",2.98,8.91,74,2027-01
+Mexico,MX,"10 GB, 14 days",9.69,20.4,74,2027-01
+Morocco,MA,"10 GB, 14 days",8.36,17.4,71,2027-01
+Netherlands,NL,"10 GB, 14 days",3.61,9.05,74,2027-01
+New Zealand,NZ,"10 GB, 14 days",5.15,12.93,73,2027-01
+Norway,NO,"10 GB, 14 days",3.01,9.2,74,2027-01
+Philippines,PH,"10 GB, 14 days",5.61,12.28,74,2027-01
+Poland,PL,"10 GB, 14 days",3.65,8.95,74,2027-01
+Portugal,PT,"10 GB, 14 days",3.41,8.89,74,2027-01
+Saudi Arabia,SA,"10 GB, 14 days",10.67,19.89,72,2027-01
+Singapore,SG,"10 GB, 14 days",2.75,9.7,74,2027-01
+South Africa,ZA,"10 GB, 14 days",8.94,18.95,72,2027-01
+South Korea,KR,"10 GB, 14 days",4.37,10.2,74,2027-01
+Spain,ES,"10 GB, 14 days",3.42,9.09,74,2027-01
+Sri Lanka,LK,"10 GB, 14 days",5.98,13.79,72,2027-01
+Sweden,SE,"10 GB, 14 days",3.42,9.04,74,2027-01
+Switzerland,CH,"10 GB, 14 days",3.02,9.59,74,2027-01
+Taiwan,TW,"10 GB, 14 days",4.64,13.27,68,2027-01
+Tanzania,TZ,"10 GB, 14 days",14.89,33.9,71,2027-01
+Thailand,TH,"10 GB, 14 days",3.91,9.25,74,2027-01
+Türkiye,TR,"10 GB, 14 days",2.76,7.39,74,2027-01
+United Arab Emirates,AE,"10 GB, 14 days",7.92,20.16,71,2027-01
+United Kingdom,GB,"10 GB, 14 days",3.41,9.04,74,2027-01
+United States,US,"10 GB, 14 days",4.84,10.9,75,2027-01
+Vietnam,VN,"10 GB, 14 days",3.74,9.89,74,2027-01

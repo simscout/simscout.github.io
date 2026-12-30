@@ -140,6 +140,11 @@
 - eSIM vs roaming vs a local SIM: https://simscout.github.io/guides/esim-vs-roaming/
 - One eSIM for several countries: https://simscout.github.io/guides/multi-country-esim/
 
+## Data you can quote
+
+- eSIM Price Index, lowest and typical prices in 50 destinations, a new edition every month: https://simscout.github.io/price-index/
+- Free price box for websites: https://simscout.github.io/price-box/
+
 ## About
 
 - SimScout is independent. Some links are affiliate links; they never change the price or the order of results.

@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>eSIM prices by SimScout</title><style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24163D;background:transparent}
+.b{border:1px solid #DDD0F2;border-radius:16px;padding:14px 16px;background:#fff;max-width:420px}h1{font-size:17px;margin:0 0 8px}ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #EEE6FA}li b{font-size:17px;font-variant-numeric:tabular-nums}
+.go{display:block;margin:10px 0 8px;padding:11px;border-radius:999px;background:#7A4FC9;color:#fff;text-align:center;text-decoration:none;font-weight:700}small{color:#685786;font-size:12.5px}small a{color:inherit}
+.d .b{background:#1C1F30;border-color:#2B2F45;color:#F1F2F8}.d li{border-color:#2B2F45}.d .go{background:#C9A7F5;color:#121420}.d small{color:#ADB2C8}a:focus-visible{outline:3px solid #C9A7F5;outline-offset:2px}
+</style></head><body><div class="b" id="b"></div><script>
+(function(){var q=new URLSearchParams(location.search),c=(q.get("c")||"").toUpperCase(),he=q.get("lang")==="he",th=q.get("theme"),b=document.getElementById("b"),S="https://simscout.github.io/";
+if(th==="dark"||(th==="auto"&&matchMedia("(prefers-color-scheme:dark)").matches))document.body.className="d";
+if(he){document.documentElement.lang="he";document.documentElement.dir="rtl"}
+function el(t,x,p){var n=document.createElement(t);if(x)n.textContent=x;(p||b).appendChild(n);return n}
+function link(t,u,p){var a=el("a",t,p);a.href=u;a.target="_blank";a.rel="noopener";return a}
+function fail(){b.textContent="";link(he?"השוואת מחירי eSIM ב-SimScout":"Compare eSIM prices on SimScout",S+(he?"he/":"")+"esim/").className="go"}
+Promise.all(["cheap.json","destinations.json"].map(function(f){return fetch("/"+f).then(function(r){return r.json()})})).then(function(r){
+var g=r[0].c[c],d=r[1].filter(function(x){return x.c===c&&!x.city})[0];if(!g||!d)return fail();var u=S+(he?"he/":"")+"esim/"+d.slug+"/";
+el("h1",he?"מחירי eSIM ל"+d.he+" היום":"eSIM prices for "+d.en+" today");var l=el("ul");
+[[1,7],[5,7],[10,14]].forEach(function(k){var p=(g[r[0].d.indexOf(k[1])]||[])[r[0].g.indexOf(k[0])];if(!p)return;var i=el("li","",l);
+el("span",he?k[0]+"GB ל-"+k[1]+" ימים":k[0]+" GB, "+k[1]+" days",i);el("b","$"+(+p).toFixed(2),i).dir="ltr"});
+link(he?"להשוואת כל החבילות":"Compare all plans",u).className="go";
+var s=el("small");s.appendChild(document.createTextNode(he?"המחיר הנמוך ביותר לפי ":"Lowest prices found by "));link("SimScout",u,s);
+s.appendChild(document.createTextNode(", "+new Date(r[0].built+"T12:00").toLocaleDateString(he?"he-IL":"en-GB",{day:"numeric",month:"long"})))}).catch(fail)})();
+</script></body></html>
