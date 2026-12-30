@@ -144,6 +144,7 @@
 
 - eSIM Price Index, lowest and typical prices in 50 destinations, a new edition every month: https://simscout.github.io/price-index/
 - Free price box for websites: https://simscout.github.io/price-box/
+- Roaming cost calculator, a carrier day pass next to the lowest eSIM price: https://simscout.github.io/roaming-calculator/
 
 ## About
 
